@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds"
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Zhen"
+  - family-names: "Liu"
+    given-names: "Qiyu"
+  - family-names: "Xiong"
+    given-names: "Hangtian"
+  - family-names: "Liu"
+    given-names: "Chang"
+  - family-names: "Xing"
+    given-names: "Yankai"
+year: 2026
+license: "MIT"

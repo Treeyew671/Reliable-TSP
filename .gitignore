@@ -1,0 +1,46 @@
+# MATLAB temporary/autosave files
+*.asv
+*.m~
+slprj/
+sfprj/
+sccprj/
+*.slxc
+
+# MATLAB generated/binary files
+*.mex*
+*.p
+*.mlappinstall
+
+# Excel temporary files
+~$*
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and cache
+*.log
+logs/
+cache/
+tmp/
+temp/
+
+# Large/private data/result files
+data/raw/
+data/private/
+*.mat
+*.fig
+
+# Model/checkpoint files
+checkpoints/
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# Compressed files
+*.zip
+*.rar
+*.7z*.xlsx
