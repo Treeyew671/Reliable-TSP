@@ -1,8 +1,8 @@
-# Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds
+# Towards Reliable Transient Stability Prediction of Power Systems: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds
 
 This repository provides the MATLAB implementation associated with the paper:
 
-**Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds**
+**Towards Reliable Transient Stability Prediction of Power Systems: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds**
 
 ## Overview
 
@@ -73,7 +73,7 @@ If you find this repository useful in your research, please cite the correspondi
 
 ``` bibtex
 @misc{chen2026reliabletsp,
-  title={Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds},
+  title={Towards Reliable Transient Stability Prediction of Power Systems: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds},
   author={Chen, Zhen and Liu, Qiyu and Xiong, Hangtian and Liu, Chang and Xing, Yankai},
   year={2026},
   note={Manuscript Pending review}
