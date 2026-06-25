@@ -39,8 +39,8 @@ The code is recommended to run under the following environment:
 ## Data
 The complete dataset is not included in this repository due to file size limitations.
 The dataset can be accessed via Baidu Netdisk:
-- Link: https://pan.baidu.com/s/1OmEJmu1Za43nugO8pW_OxA?pwd=gzst
-- Extraction code: gzst
+- Link: https://pan.baidu.com/s/1uoHD-UcgU0ZN_33p1kvZng
+- Extraction code: i749
 Please download the dataset and prepare it locally before running the code. The data-loading paths in the scripts should be modified according to your local environment.
 
 ## Usage
@@ -62,7 +62,7 @@ A general workflow is as follows:
 
 ## Paper Information
 ** Title **
-Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds
+Towards Reliable Transient Stability Prediction of Power Systems: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds
 
 ** Authors **
 Zhen Chen, Qiyu Liu, Hangtian Xiong, Chang Liu, Yankai Xing*
@@ -76,7 +76,7 @@ If you find this repository useful in your research, please cite the correspondi
   title={Towards Reliable Transient Stability Prediction: A CNN-based Deep Ensemble Model with Optimized Class-Specific Thresholds},
   author={Chen, Zhen and Liu, Qiyu and Xiong, Hangtian and Liu, Chang and Xing, Yankai},
   year={2026},
-  note={Manuscript under review}
+  note={Manuscript Pending review}
 }
 ```
 
