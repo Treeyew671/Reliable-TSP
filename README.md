@@ -38,9 +38,6 @@ The code is recommended to run under the following environment:
 
 ## Data
 The complete dataset is not included in this repository due to file size limitations.
-The dataset can be accessed via Baidu Netdisk:
-- Link: https://pan.baidu.com/s/1uoHD-UcgU0ZN_33p1kvZng
-- Extraction code: i749
 Please download the dataset and prepare it locally before running the code. The data-loading paths in the scripts should be modified according to your local environment.
 
 ## Usage
